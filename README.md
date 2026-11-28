@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Multi-Channel Restaurant Management & Kitchen Execution System
 
 > **Academic Project — SOA Review 1 Evaluation**  
@@ -717,3 +718,6 @@ Use this checklist during your faculty review presentation:
 - [ ] **8. Demonstrate Security Edge Cases (401 Unauthorized)**:
   - Send a request without the `Authorization` header.
   - Send a request with a tampered/fake token.
+=======
+# SOA_Review1
+>>>>>>> bbb1f0848228fbe763b2ade220b0a248787904a9
